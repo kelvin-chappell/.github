@@ -2,7 +2,7 @@
 
 ## Solution implemented
 
-## Tested
+## How verified
 
 ## See also
 
